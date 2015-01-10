@@ -7,6 +7,8 @@
 
 Open up all infrastructure scripts, and rework in a way such that we can work on a component (e.g. blog using WordPress) locally or with a minimal setup.
 
+The objective is to have a better deployment strategy to allow separation between development (e.g. a local Vagrant VM, or code checkout), staging (i.e. a full deployment) and production (i.e. the live site) so we can test our changes in an environment without impacting the live "production" site.
+
 ## Priorities
 
 1. EVERYTHING through Git master branch
