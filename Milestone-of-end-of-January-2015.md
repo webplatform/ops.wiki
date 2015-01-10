@@ -39,11 +39,11 @@ Objective in picking candidates with different stacks so we can replicate on sim
 
 Most of the following should be already exploded in tasks [assigned to the present *Milestone*](https://github.com/webplatform/infrastructure-work/issues?q=is%3Aopen&milestone=1)
 
-* X Deploy WordPress and theme through Salt only #22
-* Ensure automatic backup of blog images, commit into GitHub (done in #22)
+* X Deploy WordPress and theme through Salt only [#22](https://github.com/webplatform/infrastructure-work/issues/22)
+* Ensure automatic backup of blog images, commit into GitHub (done in [#22](https://github.com/webplatform/infrastructure-work/issues/22))
 * X Ensure automatic backup of blog images, commit into GitHub
-* X Make production Mail server into DreamCompute #51
-* Ensure automatic backup of ElasticSearch indexes #50
+* X Make production Mail server into DreamCompute [#51](https://github.com/webplatform/infrastructure-work/issues/51)
+* Ensure automatic backup of ElasticSearch indexes [#50](https://github.com/webplatform/infrastructure-work/issues/50)
 * Deploy MediaWiki automatically through Salt only
   * Ensure compat repo is handled
   * Ensure sitemap is updated and handled
@@ -52,20 +52,20 @@ Most of the following should be already exploded in tasks [assigned to the prese
   * campaign-bookmarklet
   * docsprint-dashboard
   * LumberJack bot frontend
-* Apache to return static error pages #52
+* Apache to return static error pages [#52](https://github.com/webplatform/infrastructure-work/issues/52)
 
 
 ## Nice to have:
 
 * Salt master is built EXCLUSIVELY from `_utils/new-saltmaster*.sh` scripts that fetches every required git projects
 * Apache VHost to support both SSL and non SSL
-  * MediaWiki (docs.wpo)
-  * WordPress (blog.wpo)
-  * Homepage (www.wpo)
-  * BugGenie (project.wpo)
+  * MediaWiki (`docs.wpo`)
+  * WordPress (`blog.wpo`)
+  * Homepage (`www.wpo`)
+  * BugGenie (`project.wpo`)
 * NGINX VHost to support both SSL and non SSL
-  * Piwik (stats.wpo)
-  * Notes (notes.wpo)
+  * Piwik (`stats.wpo`)
+  * Notes (`notes.wpo`)
 * Rework Fastly VCL configs ([docs, project, blog, www, stats].wpo)
   * Ensure to remove any cookies except the one required for each of them
   * Force SSL (except [blog, project])
