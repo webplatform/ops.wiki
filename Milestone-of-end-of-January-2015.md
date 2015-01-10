@@ -42,7 +42,7 @@ Most of the following should be already exploded in tasks [assigned to the prese
 * [x] Deploy WordPress and theme through Salt only [#22](https://github.com/webplatform/infrastructure-work/issues/22)
 * [ ] Ensure automatic backup of blog images, commit into GitHub (done in [#22](https://github.com/webplatform/infrastructure-work/issues/22))
 * [x] Make production Mail server into DreamCompute [#51](https://github.com/webplatform/infrastructure-work/issues/51)
-* [ ]Ensure automatic backup of ElasticSearch indexes [#50](https://github.com/webplatform/infrastructure-work/issues/50)
+* [ ] Ensure automatic backup of ElasticSearch indexes [#50](https://github.com/webplatform/infrastructure-work/issues/50)
 * [ ] Deploy MediaWiki automatically through Salt only
   * [ ] Ensure compat repo is handled
   * [ ] Ensure sitemap is updated and handled
