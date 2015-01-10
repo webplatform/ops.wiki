@@ -4,21 +4,31 @@
 
 ## Objective
 
-Make most of the infrastructure deployed automatically, that supports local workspace (e.g. through Vagrant) and handled by scripts that can be published in the public without private data.
+Open up all infrastructure scripts, and rework in a way such that we can work on a component (e.g. blog using WordPress) locally or with a minimal setup.
+
+## Priorities
+
+1. EVERYTHING through Git master branch
+2. Each component can be deployed with one salt `state.sls` run
+3. Each component uses last version we can support (e.g. WordPress, BugGenie, etc)
+4. Components runs correctly locally with basic config, salt applies environment specific
+5. Publish on public GitHub states + pillars
 
 ## Definition of done
 
-1. At least 3 projects
+1. At least 3 components (e.g. annotation-server, homepage, wiki)
 1. Project `Makefile` default rule should fetch dependencies (bower, npm, composer, etc) and allow web app to run locally
 1. Project `Vagrantfile` runs minimal VM for development
 1. Project configuration use sensible defaults for local/vagrant development
 1. Salt writes config with appropriate keys/passwords externally
 
-### Candidates
+## Candidates
 
-1. Blog. From repo webplatform/blog-service
-2. MediaWiki. From repo webplatform/docs-service
-3. Hypothesis. From repo webplatform/annotation-service
+Objective in picking candidates with different stacks so we can replicate on similar easily.
+
+1. Blog (WordPress)
+2. Docs (MediaWiki)
+3. Annotation service (Hypothesis)
 4. Homepage
 5. Account system
 
@@ -26,8 +36,7 @@ Make most of the infrastructure deployed automatically, that supports local work
 
 * X Deploy WordPress and theme through Salt only
 * X Ensure automatic backup of blog images, commit into GitHub
-* X Make production Mail server into DreamCompute
-  (DNS PTR records aren´t pointing current production anymore, this is bad)
+* X Make production Mail server into DreamCompute (DNS PTR records aren´t pointing current production anymore, this is bad)
 * Deploy annotator-service through Salt only
 * Ensure automatic backup of ElasticSearch indexes
 * Deploy WordPress and theme through Salt only
