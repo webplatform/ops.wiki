@@ -27,39 +27,37 @@ Open up all infrastructure scripts, and rework in a way such that we can work on
 Objective in picking candidates with different stacks so we can replicate on similar easily.
 
 1. Blog (WordPress)
-2. Docs (MediaWiki)
-3. Annotation service (Hypothesis)
-4. Homepage
-5. Account system
+1. Docs (MediaWiki)
+1. Annotation service (Hypothesis)
+1. Homepage
+1. Account system
+1. Discourse
+1. Piwik
+
 
 ## Must be done
 
-* X Deploy WordPress and theme through Salt only
+Most of the following should be already exploded in tasks [assigned to the present *Milestone*](https://github.com/webplatform/infrastructure-work/issues?q=is%3Aopen&milestone=1)
+
+* X Deploy WordPress and theme through Salt only #22
+* Ensure automatic backup of blog images, commit into GitHub (done in #22)
 * X Ensure automatic backup of blog images, commit into GitHub
-* X Make production Mail server into DreamCompute (DNS PTR records aren´t pointing current production anymore, this is bad)
-* Deploy annotator-service through Salt only
-* Ensure automatic backup of ElasticSearch indexes
-* Deploy WordPress and theme through Salt only
-* Ensure automatic backup of blog images, commit into GitHub
+* X Make production Mail server into DreamCompute #51
+* Ensure automatic backup of ElasticSearch indexes #50
 * Deploy MediaWiki automatically through Salt only
   * Ensure compat repo is handled
   * Ensure sitemap is updated and handled
   * Update code ONLY through update script
-* Deploy homepage automatically through Salt
-  * campaign-bookmarklet is handled
-  * docsprint-dashboard is handled
-  * bots frontend is handled
-  * copy error pages /srv/webplatform/errors on EVERY nodes
-  (so that Apache/NGINX/Fastly can use without guessing which one has the files)
-  * Update code ONLY through update script
-* Deploy piwik automatically through Salt
-* Apache to return static error pages (/srv/webplatform/errors) for each VHost
-* NGINX to return static error pages for each VHost ^^
-* Rebuild EVERY nodes from scratch using only _utils/new-saltmaster*.sh
+* Homepage deployment should consider also those separate modules:
+  * campaign-bookmarklet
+  * docsprint-dashboard
+  * LumberJack bot frontend
+* Apache to return static error pages #52
 
 
 ## Nice to have:
 
+* Salt master is built EXCLUSIVELY from `_utils/new-saltmaster*.sh` scripts that fetches every required git projects
 * Apache VHost to support both SSL and non SSL
   * MediaWiki (docs.wpo)
   * WordPress (blog.wpo)
