@@ -1,6 +1,7 @@
 # Milestone end of January
 
 * [Issues](https://github.com/webplatform/infrastructure-work/issues?q=is%3Aopen&milestone=1)
+* [Original project scratchpad](https://docs.webplatform.org/wiki/WPD:Infrastructure/analysis/2014-Improvements_plan#To_do)
 
 ## Objective
 
