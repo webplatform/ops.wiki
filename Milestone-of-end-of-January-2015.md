@@ -6,6 +6,22 @@
 
 Make most of the infrastructure deployed automatically, that supports local workspace (e.g. through Vagrant) and handled by scripts that can be published in the public without private data.
 
+## Definition of done
+
+1. At least 3 projects
+1. Project `Makefile` default rule should fetch dependencies (bower, npm, composer, etc) and allow web app to run locally
+1. Project `Vagrantfile` runs minimal VM for development
+1. Project configuration use sensible defaults for local/vagrant development
+1. Salt writes config with appropriate keys/passwords externally
+
+### Candidates
+
+1. Blog. From repo webplatform/blog-service
+2. MediaWiki. From repo webplatform/docs-service
+3. Hypothesis. From repo webplatform/annotation-service
+4. Homepage
+5. Account system
+
 ## Must be done
 
 * X Deploy WordPress and theme through Salt only
