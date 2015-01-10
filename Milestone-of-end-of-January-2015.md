@@ -39,20 +39,19 @@ Objective in picking candidates with different stacks so we can replicate on sim
 
 Most of the following should be already exploded in tasks [assigned to the present *Milestone*](https://github.com/webplatform/infrastructure-work/issues?q=is%3Aopen&milestone=1)
 
-* X Deploy WordPress and theme through Salt only [#22](https://github.com/webplatform/infrastructure-work/issues/22)
-* Ensure automatic backup of blog images, commit into GitHub (done in [#22](https://github.com/webplatform/infrastructure-work/issues/22))
-* X Ensure automatic backup of blog images, commit into GitHub
-* X Make production Mail server into DreamCompute [#51](https://github.com/webplatform/infrastructure-work/issues/51)
-* Ensure automatic backup of ElasticSearch indexes [#50](https://github.com/webplatform/infrastructure-work/issues/50)
-* Deploy MediaWiki automatically through Salt only
-  * Ensure compat repo is handled
-  * Ensure sitemap is updated and handled
-  * Update code ONLY through update script
-* Homepage deployment should consider also those separate modules:
+* [x] Deploy WordPress and theme through Salt only [#22](https://github.com/webplatform/infrastructure-work/issues/22)
+* [ ] Ensure automatic backup of blog images, commit into GitHub (done in [#22](https://github.com/webplatform/infrastructure-work/issues/22))
+* [x] Make production Mail server into DreamCompute [#51](https://github.com/webplatform/infrastructure-work/issues/51)
+* [ ]Ensure automatic backup of ElasticSearch indexes [#50](https://github.com/webplatform/infrastructure-work/issues/50)
+* [ ] Deploy MediaWiki automatically through Salt only
+  * [ ] Ensure compat repo is handled
+  * [ ] Ensure sitemap is updated and handled
+  * [ ] Update code ONLY through update script
+* [ ] Homepage deployment should consider also those separate modules:
   * campaign-bookmarklet
   * docsprint-dashboard
   * LumberJack bot frontend
-* Apache to return static error pages [#52](https://github.com/webplatform/infrastructure-work/issues/52)
+* [ ] Apache to return static error pages [#52](https://github.com/webplatform/infrastructure-work/issues/52)
 
 
 ## Nice to have:
