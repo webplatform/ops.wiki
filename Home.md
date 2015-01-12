@@ -10,7 +10,8 @@ This wiki will hold short documents that are meant to give more details about a 
 
 ### Edit labels
 
-To edit labels across all linked projects, use the following.
+To edit labels across *Huboard linked projects*, use the following.
+
 * [infrastructure-work](https://github.com/webplatform/infrastructure-work/labels?sort=name-asc)
 * [annotation-service](https://github.com/webplatform/annotation-service/labels?sort=name-asc)
 * [webplatform-wordpress-theme](https://github.com/webplatform/webplatform-wordpress-theme/labels?sort=name-asc)
