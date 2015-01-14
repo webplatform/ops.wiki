@@ -1,7 +1,7 @@
 # Milestone end of January
 
 * [Issues](https://github.com/webplatform/ops/issues?q=is%3Aopen&milestone=1)
-* [Original project scratchpad in WPD:Infrastructure/analysis/2014-Improvements_plan](https://docs.webplatform.org/wiki/WPD:Infrastructure/analysis/2014-Improvements_plan)
+* [Original project scratchpad in WPD:Infrastructure/analysis/2014-Improvements_plan](https://docs.webplatform.org/wiki/WPD:Infrastructure/analysis/2014-Improvements_plan) ***There might still be issues to be migrated, the most important had been moved***
 
 ## Objective
 
