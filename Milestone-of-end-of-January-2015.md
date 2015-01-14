@@ -1,6 +1,6 @@
 # Milestone end of January
 
-* [Issues](https://github.com/webplatform/infrastructure-work/issues?q=is%3Aopen&milestone=1)
+* [Issues](https://github.com/webplatform/ops/issues?q=is%3Aopen&milestone=1)
 * [Original project scratchpad in WPD:Infrastructure/analysis/2014-Improvements_plan](https://docs.webplatform.org/wiki/WPD:Infrastructure/analysis/2014-Improvements_plan)
 
 ## Objective
@@ -40,12 +40,12 @@ Objective in picking candidates with different stacks so we can replicate on sim
 
 ## Must be done
 
-Most of the following should be already exploded in tasks [assigned to the present *Milestone*](https://github.com/webplatform/infrastructure-work/issues?q=is%3Aopen&milestone=1)
+Most of the following should be already exploded in tasks [assigned to the present *Milestone*](https://github.com/webplatform/ops/issues?q=is%3Aopen&milestone=1)
 
-* [x] Deploy WordPress and theme through Salt only [#22](https://github.com/webplatform/infrastructure-work/issues/22)
-* [ ] Ensure automatic backup of blog images, commit into GitHub (done in [#22](https://github.com/webplatform/infrastructure-work/issues/22))
-* [x] Make production Mail server into DreamCompute [#51](https://github.com/webplatform/infrastructure-work/issues/51)
-* [ ] Ensure automatic backup of ElasticSearch indexes [#50](https://github.com/webplatform/infrastructure-work/issues/50)
+* [x] Deploy WordPress and theme through Salt only [#22](https://github.com/webplatform/ops/issues/22)
+* [ ] Ensure automatic backup of blog images, commit into GitHub (done in [#22](https://github.com/webplatform/ops/issues/22))
+* [x] Make production Mail server into DreamCompute [#51](https://github.com/webplatform/ops/issues/51)
+* [ ] Ensure automatic backup of ElasticSearch indexes [#50](https://github.com/webplatform/ops/issues/50)
 * [ ] Deploy MediaWiki automatically through Salt only
   * [ ] Ensure compat repo is handled
   * [ ] Ensure sitemap is updated and handled
@@ -54,7 +54,7 @@ Most of the following should be already exploded in tasks [assigned to the prese
   * campaign-bookmarklet
   * docsprint-dashboard
   * LumberJack bot frontend
-* [ ] Apache to return static error pages [#52](https://github.com/webplatform/infrastructure-work/issues/52)
+* [ ] Apache to return static error pages [#52](https://github.com/webplatform/ops/issues/52)
 
 
 ## Nice to have:
